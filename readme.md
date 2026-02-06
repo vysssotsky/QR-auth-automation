@@ -29,8 +29,8 @@ Proof-of-concept проект, демонстрирующий автоматиз
   Windows: Установите zbar shared library.
 ---
 Запуск (bash)
-export DISCORD_TOKEN="ваш_токен"
-python main.py
+- export DISCORD_TOKEN="ваш_токен"
+- python main.py
 ---
 Технологии:
 
@@ -69,3 +69,4 @@ python main.py
 ## Статус проекта
 
 Proof of Concept / Research project.
+
